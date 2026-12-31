@@ -5,4 +5,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/NeuralAryan/LeetCode-Submissions/tree/master/1791-find-center-of-star-graph) |
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/NeuralAryan/LeetCode-Submissions/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/NeuralAryan/LeetCode-Submissions/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
