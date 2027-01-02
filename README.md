@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/NeuralAryan/LeetCode-Submissions/tree/master/0001-two-sum) |
+| [1796-second-largest-digit-in-a-string](https://github.com/NeuralAryan/LeetCode-Submissions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Binary Search
 |  |
 | ------- |
@@ -21,4 +22,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/NeuralAryan/LeetCode-Submissions/tree/master/0278-first-bad-version) |
+## String
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/NeuralAryan/LeetCode-Submissions/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
